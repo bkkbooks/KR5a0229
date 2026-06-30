@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0229/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0229/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 龍虎中丹訣
+  date: '2015-08-28 23:42:42.242106'
+  source:
+    repository: kanripo
+    path: KR5a0229
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0229_000-ZTDZ.yaml, hash: 'sha256:bcd16f2b5540abacf387e46a71c0e8776487590ac8ae55be8acc72655659a959'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0229_000-ZTDZ.markers.yaml, hash: 'sha256:8e00d2a6dd509b8f80a3cca38c8667a3225667db97f320fa1ff8334c2c4abf9d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0229_SJB_000-040321c
+    span:
+    - body
+    - 0
+    - 1073
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:e230755e0e61c0b7c24d6c37169c904148e12efa33b9b1484a9cb72bce7b2862
